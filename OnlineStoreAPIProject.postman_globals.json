@@ -1,0 +1,27 @@
+{
+	"id": "1438c143-068d-4a21-846d-2dea5db62c91",
+	"values": [
+		{
+			"key": "username",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "password",
+			"value": "",
+			"type": "default",
+			"enabled": true
+		},
+		{
+			"key": "base_url",
+			"value": "https://fakestoreapi.com/",
+			"type": "default",
+			"enabled": true
+		}
+	],
+	"name": "OnlineStoreAPIProject Globals",
+	"_postman_variable_scope": "globals",
+	"_postman_exported_at": "2026-12-20T09:53:14.775Z",
+	"_postman_exported_using": "Postman/12.41.7"
+}
